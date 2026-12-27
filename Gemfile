@@ -43,3 +43,4 @@ if ruby_version >= Gem::Version.new('3.3')
 end
 
 gem 'benchmark' if ruby_version >= Gem::Version.new('4.0')
+gem 'tsort' if ruby_version >= Gem::Version.new('4.1')
